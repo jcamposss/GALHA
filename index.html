@@ -203,10 +203,6 @@
           <img src="assets/img/condicionantes-v3.webp" alt="Diagrama de condicionantes: trajetória solar e ventos predominantes" loading="lazy" />
           <figcaption>Condicionantes · trajetória solar e ventos predominantes</figcaption>
         </figure>
-        <figure class="drain" data-reveal data-lightbox="lugar-drenante" data-caption="Piso drenante · concreto poroso sobre camadas filtrantes e drenantes">
-          <img src="assets/img/det-piso-drenante.webp" alt="Detalhe do piso drenante" loading="lazy" />
-          <figcaption>Piso drenante · manejo das águas pluviais no térreo</figcaption>
-        </figure>
       </div>
     </section>
 
@@ -311,6 +307,89 @@
           <img src="assets/img/implantacao-anot.webp" alt="Planta de implantação entre a Av. Madre Thereza e a Praça Afonso Pena" loading="lazy" />
         </figure>
       </div>
+
+      <div class="container floors__3d-head" data-reveal><p class="setor__k">Maquete 3D · explore os pavimentos</p></div>
+      <div class="container floors__grid">
+        <div class="floors__sticky">
+          <div class="model is-fallback" data-model>
+            <div class="model__canvas" aria-label="Maquete 3D interativa do GALHA com quatro pavimentos" role="img"></div>
+            <div class="model__tags" aria-hidden="true"></div>
+            <div class="model__top">
+              <p class="model__badge"><span class="dot"></span>Maquete 3D</p>
+              <span class="model__actions"><button class="model__full" type="button" data-v3d="building" aria-label="Abrir maquete em tela cheia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.2v9.6l-8 4.4-8-4.4V7.2z M4 7.2l8 4.4 8-4.4 M12 11.6v9.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Tela cheia</span></button>
+              <button class="model__explode" aria-pressed="true"><span class="model__explode-on">Montar</span><span class="model__explode-off">Explodir</span></button></span>
+            </div>
+            <div class="model__info" aria-live="polite"><b>Todos os pavimentos</b><span>Arraste para girar · toque num andar</span></div>
+            <button class="model__activate" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M21 3v6h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Toque para girar a maquete</button>
+            <div class="model__fallback">
+              <div class="axon" aria-hidden="true">
+                <img class="axon__floor" data-floor="3" src="assets/img/piso-3.webp" alt="" style="--top:0%;--h:24.05%" />
+                <img class="axon__floor" data-floor="2" src="assets/img/piso-2.webp" alt="" style="--top:24.05%;--h:24.75%" />
+                <img class="axon__floor" data-floor="1" src="assets/img/piso-1.webp" alt="" style="--top:48.79%;--h:25.53%" />
+                <img class="axon__floor" data-floor="0" src="assets/img/piso-0.webp" alt="" style="--top:74.32%;--h:25.68%" />
+              </div>
+            </div>
+          </div>
+          <div class="floor-chips" role="group" aria-label="Escolher pavimento">
+            <button data-floor="all" class="is-active">Todos</button>
+            <button data-floor="0">Térreo</button>
+            <button data-floor="1">1º Pav.</button>
+            <button data-floor="2">2º Pav.</button>
+            <button data-floor="3">Cobertura</button>
+          </div>
+        </div>
+
+        <div class="floors__panels">
+          <article class="floor" data-floor="0">
+            <p class="floor__num">Térreo</p>
+            <h3>Cafeteria, recepção e lounge</h3>
+            <p>O principal nível de acolhimento. Um vão livre de <strong>22,13 × 11,45 m</strong> permite que o olhar atravesse o terreno da Praça Afonso Pena até o Banhado, estendendo a praça para dentro do lote.</p>
+            <div class="floor__gallery">
+              <figure data-lightbox="terreo" data-caption="Recepção"><img src="assets/img/int-recepcao.webp" alt="Recepção com balcão de madeira e logotipo GALHA" loading="lazy" /><figcaption>Recepção</figcaption></figure>
+              <figure data-lightbox="terreo" data-caption="Cafeteria sob o vão livre"><img src="assets/img/int-cafeteria.webp" alt="Cafeteria aberta sob o vão livre" loading="lazy" /><figcaption>Cafeteria</figcaption></figure>
+              <figure class="wide" data-lightbox="terreo" data-caption="Convivência ao ar livre"><img src="assets/img/ext-cinema.webp" alt="Área externa com cinema ao ar livre e mobiliário iluminado" loading="lazy" /><figcaption>Convivência ao ar livre</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="floor" data-floor="1">
+            <p class="floor__num">1º Pavimento</p>
+            <h3>Coworking e administração</h3>
+            <p>Mesas compartilhadas no centro, quatro cabines privativas com tratamento acústico, salas modulares, sala de reunião, impressão e plotagem — além de cozinha, descanso e varanda.</p>
+            <div class="floor__gallery">
+              <figure class="wide" data-lightbox="p1" data-caption="Mesas compartilhadas do coworking"><img src="assets/img/int-coworking.webp" alt="Coworking com mesas compartilhadas e jardineiras" loading="lazy" /><figcaption>Mesas compartilhadas</figcaption></figure>
+              <figure data-lightbox="p1" data-caption="Cozinha e descanso"><img src="assets/img/int-cozinha.webp" alt="Cozinha e área de descanso com mesas de madeira" loading="lazy" /><figcaption>Cozinha e descanso</figcaption></figure>
+              <figure data-lightbox="p1" data-caption="Sala de reunião"><img src="assets/img/int-reuniao.webp" alt="Sala de reunião com projeção" loading="lazy" /><figcaption>Sala de reunião</figcaption></figure>
+              <figure data-lightbox="p1" data-caption="Administração"><img src="assets/img/int-administracao.webp" alt="Ambiente administrativo com estações de trabalho" loading="lazy" /><figcaption>Administração</figcaption></figure>
+              <figure data-lightbox="p1" data-caption="Sala modular"><img src="assets/img/int-sala-modular.webp" alt="Sala modular com mesa longa de madeira" loading="lazy" /><figcaption>Sala modular</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="floor" data-floor="2">
+            <p class="floor__num">2º Pavimento</p>
+            <h3>Produção audiovisual e eventos</h3>
+            <p>Estúdios de vídeo, fotografia, som, podcast e estúdios rápidos, salas de edição, sala multiuso, lounge e varanda. Paredes com placas duplas de gesso, lã de rocha e câmara de ar garantem o isolamento acústico.</p>
+            <div class="floor__gallery">
+              <figure class="wide" data-lightbox="p2" data-caption="Estúdio de vídeo"><img src="assets/img/int-video.webp" alt="Estúdio de vídeo com fundo verde e iluminação" loading="lazy" /><figcaption>Estúdio de vídeo</figcaption></figure>
+              <figure data-lightbox="p2" data-caption="Estúdio de fotografia"><img src="assets/img/int-foto.webp" alt="Estúdio de fotografia com fundo infinito e softboxes" loading="lazy" /><figcaption>Estúdio de fotografia</figcaption></figure>
+              <figure data-lightbox="p2" data-caption="Sala de podcast"><img src="assets/img/int-podcast.webp" alt="Sala de podcast com iluminação quente" loading="lazy" /><figcaption>Podcast</figcaption></figure>
+              <figure data-lightbox="p2" data-caption="Sala multiuso"><img src="assets/img/int-multiuso.webp" alt="Sala multiuso com cadeiras para eventos" loading="lazy" /><figcaption>Sala multiuso</figcaption></figure>
+              <figure data-lightbox="p2" data-caption="Lounge"><img src="assets/img/int-lounge.webp" alt="Lounge com sofás e vista para as árvores" loading="lazy" /><figcaption>Lounge</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="floor" data-floor="3">
+            <p class="floor__num">Cobertura</p>
+            <h3>Terraço e contemplação</h3>
+            <p>Cerca de <strong>600 m²</strong> de rooftop com pergolados, jardins e decks — espaço de convivência, yoga, descanso e contemplação da paisagem do Banhado ao pôr do sol.</p>
+            <div class="floor__gallery">
+              <figure class="wide" data-lightbox="p3" data-caption="Yoga ao pôr do sol"><img src="assets/img/roof-yoga.webp" alt="Pessoas praticando yoga no deck do rooftop" loading="lazy" /><figcaption>Bem-estar</figcaption></figure>
+              <figure data-lightbox="p3" data-caption="Pergolado"><img src="assets/img/roof-pergolado.webp" alt="Pergolado de madeira no rooftop" loading="lazy" /><figcaption>Pergolado</figcaption></figure>
+              <figure data-lightbox="p3" data-caption="Jardins do rooftop"><img src="assets/img/roof-jardim.webp" alt="Jardins com palmeiras no rooftop" loading="lazy" /><figcaption>Jardins</figcaption></figure>
+              <figure class="wide" data-lightbox="p3" data-caption="Vista para o Banhado"><img src="assets/img/roof-deck.webp" alt="Deck com mesas e vista para a mata do Banhado" loading="lazy" /><figcaption>Vista para o Banhado</figcaption></figure>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
     <!-- ============ DESENHOS ============ -->
@@ -386,9 +465,10 @@
                 <figure data-lightbox="pp-p3" data-caption="Vista para o Banhado"><img src="assets/img/roof-deck.webp" alt="Vista para o Banhado" loading="lazy" /><figcaption>Vista para o Banhado</figcaption></figure>
               </div>
               <p class="plan__k">Detalhamento</p>
-              <div class="plan__dets plan__dets--2">
+              <div class="plan__dets plan__dets--3">
                 <figure data-lightbox="pd-p3" data-caption="Laje verde"><img src="assets/img/det-laje-verde.webp" alt="Laje verde" loading="lazy" /><figcaption>Laje verde</figcaption></figure>
                 <figure data-lightbox="pd-p3" data-caption="Deck drenante"><img src="assets/img/det-deck.webp" alt="Deck drenante" loading="lazy" /><figcaption>Deck drenante</figcaption></figure>
+                <figure data-lightbox="pd-p3" data-caption="Piso drenante"><img src="assets/img/det-piso-drenante.webp" alt="Piso drenante" loading="lazy" /><figcaption>Piso drenante</figcaption></figure>
               </div>
             </div>
           </div>
