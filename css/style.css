@@ -1038,6 +1038,7 @@ html.v3d-open { overflow: hidden; }
 .plan__cap { margin: 0; font-family: var(--f-serif); font-size: clamp(1rem, 1.4vw, 1.2rem); line-height: 1.5; color: var(--sand); }
 .plan__cap span { display: block; font-size: clamp(2rem, 3.4vw, 3rem); color: var(--cream); margin-bottom: .5rem; }
 .plan__pics { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.plan__pics--3 { grid-template-columns: repeat(3, 1fr); }
 .plan__pics figure { margin: 0; cursor: zoom-in; }
 .plan__pics img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; display: block; transition: transform .6s var(--ease); }
 .plan__pics figure:hover img { transform: scale(1.03); }
