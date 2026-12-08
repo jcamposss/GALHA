@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>GALHA — Espaço de Coworking, Produção Audiovisual e Cultura</title>
+  <meta name="description" content="GALHA: Espaço de Coworking, Produção Audiovisual e Cultura. Trabalho Final de Graduação em Arquitetura e Urbanismo de Júlia Gagliardi Figueira — Univap, 2026. São José dos Campos, entre a Praça Afonso Pena e o Banhado." />
+  <meta name="theme-color" content="#0b3644" />
+  <meta property="og:title" content="GALHA — Coworking, Produção Audiovisual e Cultura" />
+  <meta property="og:description" content="Projeto arquitetônico de Júlia Gagliardi Figueira · TFG Arquitetura e Urbanismo · Univap 2026" />
+  <meta property="og:image" content="assets/img/hero.webp" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/img/logo-galha.png" />
+  <script>document.documentElement.classList.add('js')</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lustria&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/img/hero.webp" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ============ PRELOADER ============ -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <img src="assets/img/logo-galha.png" alt="" class="loader__logo" />
+      <div class="loader__bar"><span></span></div>
+      <p class="loader__count"><span>0</span>%</p>
+    </div>
+    <svg class="loader__wave" viewBox="0 0 1440 160" preserveAspectRatio="none"><path d="M0,80 C360,160 1080,0 1440,80 L1440,160 L0,160Z"/></svg>
+  </div>
+
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a href="#top" class="nav__brand" aria-label="GALHA — início">
+      <img src="assets/img/logo-galha.png" alt="GALHA" class="nav__logo nav__logo--dark" />
+      <img src="assets/img/logo-galha-light.png" alt="" class="nav__logo nav__logo--light" aria-hidden="true" />
+    </a>
+    <nav class="nav__links" aria-label="Seções">
+      <a href="#projeto">Projeto</a>
+      <a href="#conceito">Conceito</a>
+      <a href="#lugar">Lugar</a>
+      <a href="#pavimentos">Pavimentos</a>
+      <a href="#desenhos">Desenhos</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#apresentacao">Filme</a>
+      <a href="#historia">HQ</a>
+      <a href="jogo/" class="nav__play">Jogar</a>
+    </nav>
+    <a href="https://www.instagram.com/arq.jugagliardi/" class="nav__ig" target="_blank" rel="noopener" aria-label="Instagram de Júlia Gagliardi (@arq.jugagliardi)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg></a>
+    <a href="#creditos" class="nav__cta magnetic"><span>Sobre a autora</span></a>
+    <button class="nav__burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <div class="menu" data-lenis-prevent aria-hidden="true">
+    <nav>
+      <a href="#projeto">Projeto</a>
+      <a href="#conceito">Conceito</a>
+      <a href="#lugar">Lugar</a>
+      <a href="#pavimentos">Pavimentos</a>
+      <a href="#desenhos">Desenhos</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#apresentacao">O filme</a>
+      <a href="#historia">A história</a>
+      <a href="jogo/">Passeio 3D (jogo)</a>
+      <a href="#creditos">Créditos</a>
+    </nav>
+    <a class="menu__ig" href="https://www.instagram.com/arq.jugagliardi/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg><span>@arq.jugagliardi</span></a>
+  </div>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero" data-theme="dark">
+      <div class="hero__media">
+        <img src="assets/img/hero.webp" alt="Render da fachada do GALHA ao entardecer, com brises de madeira e o vão livre no térreo" />
+      </div>
+      <div class="hero__shade"></div>
+
+      <div class="hero__content">
+        <p class="eyebrow hero__eyebrow"><span class="dot"></span>Trabalho Final de Graduação · Arquitetura e Urbanismo · 2026</p>
+        <h1 class="hero__title" aria-label="GALHA">
+          <span class="hero__title-line">GALHA</span>
+        </h1>
+        <p class="hero__sub">Espaço de Coworking, <br class="br-sm" />Produção Audiovisual e Cultura</p>
+        <div class="hero__meta">
+          <span>São José dos Campos · SP</span>
+          <span class="sep"></span>
+          <span>Entre a Praça Afonso Pena e o Banhado</span>
+        </div>
+      </div>
+
+      <a href="#projeto" class="hero__scroll" aria-label="Rolar para o projeto">
+        <span>Role</span>
+        <i></i>
+      </a>
+
+      <svg class="wave wave--hero" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="gCopper" x1="0" x2="1">
+            <stop offset="0" stop-color="#c98c4c"/><stop offset=".5" stop-color="#b06f31"/><stop offset="1" stop-color="#8a4a12"/>
+          </linearGradient>
+          <linearGradient id="gTeal" x1="0" x2="1">
+            <stop offset="0" stop-color="#0b3644"/><stop offset=".55" stop-color="#0b3644"/><stop offset=".75" stop-color="#7a5230"/><stop offset="1" stop-color="#9a5a1e"/>
+          </linearGradient>
+        </defs>
+        <path data-wave='{"base":120,"amp":34,"freq":1.2,"speed":0.35,"phase":0}' fill="url(#gCopper)"/>
+        <path data-wave='{"base":140,"amp":30,"freq":1.1,"speed":0.3,"phase":1.4,"stroke":1}' fill="none" stroke="#f3dfc6" stroke-width="3" opacity=".9"/>
+        <path data-wave='{"base":150,"amp":32,"freq":1.05,"speed":0.28,"phase":1.9}' fill="url(#gTeal)"/>
+        <path data-wave='{"base":185,"amp":22,"freq":0.9,"speed":0.22,"phase":2.6}' fill="#f3e6d6"/>
+        <path data-wave='{"base":200,"amp":18,"freq":0.85,"speed":0.2,"phase":3.1}' fill="#fbf6f0"/>
+      </svg>
+    </section>
+
+    <!-- ============ PROJETO / MANIFESTO ============ -->
+    <section class="intro" id="projeto">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 class="h-section">O projeto</h2>
+        </div>
+
+        <p class="manifesto" data-words>
+          Um equipamento arquitetônico que reúne <em>trabalho colaborativo</em>, <em>produção audiovisual</em> e <em>cultura</em> no centro de São José dos Campos — costurando a cidade à paisagem do Banhado.
+        </p>
+
+        <div class="intro__grid">
+          <div class="intro__text" data-reveal>
+            <p class="label">Por quê?</p>
+            <p>Atender às novas formas de trabalho e produção criativa, promovendo a requalificação de uma área subutilizada. A proposta nasce do crescimento da economia criativa e da necessidade de um lugar que reúna essas atividades e se relacione com o espaço público.</p>
+          </div>
+          <figure class="intro__sketch" data-sketch>
+            <img src="assets/img/sketch-edificio.png" alt="Croqui em traço cobre do edifício GALHA" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Coworking</span><i></i><span>Produção Audiovisual</span><i></i><span>Cultura</span><i></i><span>Economia Criativa</span><i></i><span>Permeabilidade Urbana</span><i></i>
+        <span>Coworking</span><i></i><span>Produção Audiovisual</span><i></i><span>Cultura</span><i></i><span>Economia Criativa</span><i></i><span>Permeabilidade Urbana</span><i></i>
+      </div>
+    </div>
+
+    <!-- ============ CONCEITO (GALHA) ============ -->
+    <section class="concept" id="conceito">
+      <div class="container concept__grid concept__grid--solo">
+        <div class="concept__text">
+          <div class="section-head" data-reveal><h2 class="h-section">Conceito</h2></div>
+          <ul class="concept__list" data-reveal>
+            <li>Conexão entre pessoas, atividades e espaços;</li>
+            <li>Colaboração e troca de conhecimentos;</li>
+            <li>Integração entre trabalho, criatividade e cultura;</li>
+            <li>Relação entre arquitetura, cidade e paisagem.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARA QUEM / COMO ============ -->
+    <section class="people">
+      <div class="container">
+        <div class="people__row">
+          <p class="label" data-reveal>Para quem?</p>
+          <ul class="icons" data-stagger>
+            <li><img src="assets/img/icon-estudantes.webp" alt="" loading="lazy" /><span>Estudantes</span></li>
+            <li><img src="assets/img/icon-profissionais.webp" alt="" loading="lazy" /><span>Profissionais</span></li>
+            <li><img src="assets/img/icon-criadores.webp" alt="" loading="lazy" /><span>Criadores de conteúdo</span></li>
+            <li><img src="assets/img/icon-comunidade.webp" alt="" loading="lazy" /><span>Comunidade</span></li>
+          </ul>
+        </div>
+        <div class="people__row">
+          <p class="label" data-reveal>Como?</p>
+          <ul class="icons icons--how" data-stagger>
+            <li><img src="assets/img/icon-requalificar.webp" alt="" loading="lazy" /><span>Requalificar</span></li>
+            <li><img src="assets/img/icon-conectar.webp" alt="" loading="lazy" /><span>Conectar</span></li>
+            <li><img src="assets/img/icon-integrar.webp" alt="" loading="lazy" /><span>Integrar</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LUGAR ============ -->
+    <section class="place" id="lugar" data-theme="dark">
+      <svg class="wave wave--top" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
+        <path data-wave='{"base":60,"amp":26,"freq":1,"speed":0.25,"phase":0,"invert":1}' fill="#fbf6f0"/>
+        <path data-wave='{"base":70,"amp":24,"freq":1,"speed":0.25,"phase":0.25,"stroke":1}' fill="none" stroke="#b4783d" stroke-width="3"/>
+      </svg>
+      <div class="container place__grid">
+        <div class="place__info">
+          <div class="section-head section-head--light" data-reveal><h2 class="h-section">Localização</h2></div>
+          <p class="lead lead--light" data-reveal>Na região central de São José dos Campos, o terreno ocupa uma posição estratégica entre a <strong>Praça Afonso Pena</strong> e o <strong>Banhado</strong> — entre a cidade consolidada e a paisagem natural.</p>
+          <address class="place__address" data-reveal>
+            Pça Afonso Pena, 104-77 · Centro<br />São José dos Campos · SP · 12210-090
+          </address>
+          <dl class="place__facts" data-stagger>
+            <div><dt>Zona</dt><dd>CMETRO-CT</dd></div>
+            <div><dt>Área do terreno</dt><dd>1.655 m²</dd></div>
+          </dl>
+        </div>
+        <div class="place__map" data-reveal>
+          <div class="map-circle">
+            <img src="assets/img/mapa.webp" alt="Mapa da área central com o terreno marcado entre a avenida e a praça" loading="lazy" />
+            <span class="map-pin"><i></i></span>
+          </div>
+          <span class="map-north" role="img" aria-label="Norte"><b>N</b><svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 1 L21 28 L12 22 L3 28 Z" fill="currentColor"/></svg></span>
+        </div>
+      </div>
+      <div class="container place__bottom">
+        <figure class="profile" data-reveal>
+          <img src="assets/img/perfil-terreno.webp" alt="Perfil topográfico mostrando o terreno no alto, com vista para o Banhado" loading="lazy" />
+          <figcaption>Perfil do terreno · a cota elevada valoriza as visuais para o Banhado, a oeste</figcaption>
+        </figure>
+        <figure class="cond" data-reveal>
+          <img src="assets/img/condicionantes-v3.webp" alt="Diagrama de condicionantes: trajetória solar e ventos predominantes" loading="lazy" />
+          <figcaption>Condicionantes · trajetória solar e ventos predominantes</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ ESTUDOS DE CASO ============ -->
+    <section class="cases">
+      <div class="container">
+        <div class="section-head" data-reveal><h2 class="h-section">Estudos de caso</h2></div>
+        <div class="cases__grid">
+          <article class="case" data-reveal>
+            <div class="case__img"><img src="assets/img/ref-masp.webp" alt="MASP, de Lina Bo Bardi, com seu vão livre sobre a Avenida Paulista" loading="lazy" /></div>
+            <h3>MASP — Museu de Arte de São Paulo</h3>
+            <p class="case__by">Lina Bo Bardi · São Paulo, 1968</p>
+            <ul>
+              <li>Vão livre e permeabilidade urbana</li>
+              <li>Integração entre arquitetura e paisagem</li>
+              <li>Apropriação coletiva do espaço público</li>
+            </ul>
+          </article>
+          <article class="case" data-reveal>
+            <div class="case__img"><img src="assets/img/ref-youtube.webp" alt="Interior do YouTube Space Rio com áreas de trabalho e produção" loading="lazy" /></div>
+            <h3>YouTube Space Rio</h3>
+            <p class="case__by">RRA + TODOS Arquitetura · Rio de Janeiro, 2017</p>
+            <ul>
+              <li>Infraestrutura de produção audiovisual</li>
+              <li>Integração entre coworking, produção e convivência</li>
+              <li>Flexibilidade espacial e setorização funcional</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARTIDO ============ -->
+    <section class="partido">
+      <div class="partido__media">
+        <img src="assets/img/ext-fachada-oeste.webp" alt="Fachada oeste com brises de madeira, elevador panorâmico e o térreo aberto" loading="lazy" />
+      </div>
+      <div class="container partido__inner">
+        <div class="partido__card" data-reveal>
+          <div class="section-head"><h2 class="h-section">Partido</h2></div>
+          <ol class="partido__list" data-stagger>
+            <li><b>01</b>Vão livre como estratégia de permeabilidade urbana</li>
+            <li><b>02</b>Continuidade dos fluxos e percursos de pedestres</li>
+            <li><b>03</b>Setorização vertical do programa de necessidades</li>
+            <li><b>04</b>Integração dos espaços de convivência</li>
+            <li><b>05</b>Valorização das visuais para o Banhado</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARTIDO · DO CONCEITO À ARQUITETURA ============ -->
+    <section class="concept concept--partido">
+      <div class="container concept__grid">
+        <div class="concept__text">
+          <p class="label" data-reveal>Partido</p>
+          <p class="lead" data-reveal>Do conceito à arquitetura: cada galho vira um espaço do edifício.</p>
+          <div class="tree__info" aria-live="polite" data-reveal>
+            <p class="tree__info-k">Explore os galhos</p>
+            <p class="tree__info-t">Toque em cada ramo para ver como o conceito vira arquitetura.</p>
+          </div>
+        </div>
+
+        <div class="tree" data-tree>
+          <svg class="tree__svg" viewBox="0 0 600 600" aria-hidden="true">
+            <defs>
+              <linearGradient id="gStem" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0" stop-color="#0b3644"/><stop offset="1" stop-color="#134a5a"/>
+              </linearGradient>
+            </defs>
+            <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path class="tstem tstem--main" d="M90,580 C130,530 150,505 175,490 C200,475 230,440 260,420 C290,400 315,385 340,370 C380,340 400,290 420,250 C440,210 450,180 470,150 C490,115 515,80 540,50"/>
+              <path class="tstem" data-k="pessoas" d="M175,490 C150,445 110,415 62,402"/>
+              <path class="tstem" data-k="trabalho" d="M260,420 C250,362 228,310 182,272"/>
+              <path class="tstem" data-k="cidade" d="M340,370 C390,372 450,392 522,382"/>
+              <path class="tstem" data-k="criatividade" d="M420,250 C384,212 352,168 332,112"/>
+              <path class="tstem" data-k="paisagem" d="M470,150 C500,150 540,168 574,192"/>
+              <path class="tstem tstem--tip" data-k="cultura" d="M470,150 C490,115 515,80 540,50"/>
+            </g>
+            <g class="tree__leaves">
+              <g transform="translate(120,452) rotate(-160)"><path class="tleaf" d="M0,0 C10,-18 34,-24 50,-15 C40,3 15,10 0,0Z"/></g>
+              <g transform="translate(216,330) rotate(-120)"><path class="tleaf tleaf--c" d="M0,0 C10,-18 34,-24 50,-15 C40,3 15,10 0,0Z"/></g>
+              <g transform="translate(236,360) rotate(-20)"><path class="tleaf" d="M0,0 C10,-18 34,-24 50,-15 C40,3 15,10 0,0Z"/></g>
+              <g transform="translate(430,384) rotate(-60)"><path class="tleaf" d="M0,0 C10,-18 34,-24 50,-15 C40,3 15,10 0,0Z"/></g>
+              <g transform="translate(470,388) rotate(40)"><path class="tleaf tleaf--c" d="M0,0 C10,-18 34,-24 50,-15 C40,3 15,10 0,0Z"/></g>
+              <g transform="translate(362,190) rotate(-150)"><path class="tleaf" d="M0,0 C10,-18 34,-24 50,-15 C40,3 15,10 0,0Z"/></g>
+              <g transform="translate(372,200) rotate(-40)"><path class="tleaf tleaf--c" d="M0,0 C10,-18 34,-24 50,-15 C40,3 15,10 0,0Z"/></g>
+              <g transform="translate(520,165) rotate(-10)"><path class="tleaf" d="M0,0 C10,-18 34,-24 50,-15 C40,3 15,10 0,0Z"/></g>
+              <g transform="translate(505,95) rotate(-150)"><path class="tleaf tleaf--c" d="M0,0 C10,-18 34,-24 50,-15 C40,3 15,10 0,0Z"/></g>
+              <g transform="translate(300,395) rotate(30)"><path class="tleaf" d="M0,0 C10,-18 34,-24 50,-15 C40,3 15,10 0,0Z"/></g>
+              <g transform="translate(150,500) rotate(20)"><path class="tleaf tleaf--c" d="M0,0 C10,-18 34,-24 50,-15 C40,3 15,10 0,0Z"/></g>
+            </g>
+            <g class="tree__dots">
+              <circle class="tdot" data-k="pessoas" cx="62" cy="402" r="7"/>
+              <circle class="tdot" data-k="trabalho" cx="182" cy="272" r="7"/>
+              <circle class="tdot" data-k="cidade" cx="522" cy="382" r="7"/>
+              <circle class="tdot" data-k="criatividade" cx="332" cy="112" r="7"/>
+              <circle class="tdot" data-k="paisagem" cx="574" cy="192" r="7"/>
+              <circle class="tdot" data-k="cultura" cx="540" cy="50" r="7"/>
+            </g>
+          </svg>
+          <button class="tree__tag" data-k="pessoas" style="--x:10.3%;--y:67%;--dx:-25%;--dy:-170%;" data-t="Estudantes, profissionais, criadores de conteúdo e comunidade dividindo o mesmo lugar.">Pessoas</button>
+          <button class="tree__tag" data-k="trabalho" style="--x:30.3%;--y:45.3%;--dx:-55%;--dy:-145%;" data-t="Coworking com mesas compartilhadas, salas modulares e cabines acústicas no 1º pavimento.">Trabalho</button>
+          <button class="tree__tag" data-k="criatividade" style="--x:55.3%;--y:18.7%;--dx:-90%;--dy:-150%;" data-t="Estúdios de vídeo, foto, som e podcast, salas de edição e estúdio multiuso no 2º pavimento.">Criatividade</button>
+          <button class="tree__tag" data-k="cultura" style="--x:90%;--y:8.3%;--dx:-115%;--dy:-50%;" data-t="Eventos, sala multiuso e cinema ao ar livre: um equipamento cultural aberto à cidade.">Cultura</button>
+          <button class="tree__tag" data-k="paisagem" style="--x:95.7%;--y:32%;--dx:-95%;--dy:60%;" data-t="Rooftop de 600 m² e visuais voltadas para o Banhado ao pôr do sol.">Paisagem</button>
+          <button class="tree__tag" data-k="cidade" style="--x:87%;--y:63.7%;--dx:-70%;--dy:60%;" data-t="Vão livre de 22,13 × 11,45 m que estende a Praça Afonso Pena para dentro do lote.">Cidade</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PAVIMENTOS ============ -->
+    <section class="floors" id="pavimentos">
+      <div class="container">
+        <div class="section-head" data-reveal><h2 class="h-section">Setorização</h2></div>
+        <p class="lead floors__lead" data-reveal>Os usos mais públicos ocupam os níveis inferiores; as atividades que exigem maior controle técnico e acústico sobem. No topo, a paisagem.</p>
+      </div>
+
+      <div class="container floors__grid">
+        <div class="floors__sticky">
+          <div class="model is-fallback" data-model>
+            <div class="model__canvas" aria-label="Maquete 3D interativa do GALHA com quatro pavimentos" role="img"></div>
+            <div class="model__tags" aria-hidden="true"></div>
+            <div class="model__top">
+              <p class="model__badge"><span class="dot"></span>Maquete 3D</p>
+              <span class="model__actions"><button class="model__full" type="button" data-v3d="building" aria-label="Abrir maquete em tela cheia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.2v9.6l-8 4.4-8-4.4V7.2z M4 7.2l8 4.4 8-4.4 M12 11.6v9.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Tela cheia</span></button>
+              <button class="model__explode" aria-pressed="true"><span class="model__explode-on">Montar</span><span class="model__explode-off">Explodir</span></button></span>
+            </div>
+            <div class="model__info" aria-live="polite"><b>Todos os pavimentos</b><span>Arraste para girar · toque num andar</span></div>
+            <button class="model__activate" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M21 3v6h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Toque para girar a maquete</button>
+            <div class="model__fallback">
+              <div class="axon" aria-hidden="true">
+                <img class="axon__floor" data-floor="3" src="assets/img/piso-3.webp" alt="" style="--top:0%;--h:24.05%" />
+                <img class="axon__floor" data-floor="2" src="assets/img/piso-2.webp" alt="" style="--top:24.05%;--h:24.75%" />
+                <img class="axon__floor" data-floor="1" src="assets/img/piso-1.webp" alt="" style="--top:48.79%;--h:25.53%" />
+                <img class="axon__floor" data-floor="0" src="assets/img/piso-0.webp" alt="" style="--top:74.32%;--h:25.68%" />
+              </div>
+            </div>
+          </div>
+          <div class="floor-chips" role="group" aria-label="Escolher pavimento">
+            <button data-floor="all" class="is-active">Todos</button>
+            <button data-floor="0">Térreo</button>
+            <button data-floor="1">1º Pav.</button>
+            <button data-floor="2">2º Pav.</button>
+            <button data-floor="3">Cobertura</button>
+          </div>
+        </div>
+
+        <div class="floors__panels">
+          <article class="floor" data-floor="0">
+            <p class="floor__num">Térreo</p>
+            <h3>Cafeteria, recepção e lounge</h3>
+            <p>O principal nível de acolhimento. Um vão livre de <strong>22,13 × 11,45 m</strong> permite que o olhar atravesse o terreno da Praça Afonso Pena até o Banhado, estendendo a praça para dentro do lote.</p>
+            <div class="floor__gallery">
+              <figure data-lightbox="terreo" data-caption="Recepção"><img src="assets/img/int-recepcao.webp" alt="Recepção com balcão de madeira e logotipo GALHA" loading="lazy" /><figcaption>Recepção</figcaption></figure>
+              <figure data-lightbox="terreo" data-caption="Cafeteria sob o vão livre"><img src="assets/img/int-cafeteria.webp" alt="Cafeteria aberta sob o vão livre" loading="lazy" /><figcaption>Cafeteria</figcaption></figure>
+              <figure class="wide" data-lightbox="terreo" data-caption="Convivência ao ar livre"><img src="assets/img/ext-cinema.webp" alt="Área externa com cinema ao ar livre e mobiliário iluminado" loading="lazy" /><figcaption>Convivência ao ar livre</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="floor" data-floor="1">
+            <p class="floor__num">1º Pavimento</p>
+            <h3>Coworking e administração</h3>
+            <p>Mesas compartilhadas no centro, quatro cabines privativas com tratamento acústico, salas modulares, sala de reunião, impressão e plotagem — além de cozinha, descanso e varanda.</p>
+            <div class="floor__gallery">
+              <figure class="wide" data-lightbox="p1" data-caption="Mesas compartilhadas do coworking"><img src="assets/img/int-coworking.webp" alt="Coworking com mesas compartilhadas e jardineiras" loading="lazy" /><figcaption>Mesas compartilhadas</figcaption></figure>
+              <figure data-lightbox="p1" data-caption="Cozinha e descanso"><img src="assets/img/int-cozinha.webp" alt="Cozinha e área de descanso com mesas de madeira" loading="lazy" /><figcaption>Cozinha e descanso</figcaption></figure>
+              <figure data-lightbox="p1" data-caption="Sala de reunião"><img src="assets/img/int-reuniao.webp" alt="Sala de reunião com projeção" loading="lazy" /><figcaption>Sala de reunião</figcaption></figure>
+              <figure data-lightbox="p1" data-caption="Administração"><img src="assets/img/int-administracao.webp" alt="Ambiente administrativo com estações de trabalho" loading="lazy" /><figcaption>Administração</figcaption></figure>
+              <figure data-lightbox="p1" data-caption="Sala modular"><img src="assets/img/int-sala-modular.webp" alt="Sala modular com mesa longa de madeira" loading="lazy" /><figcaption>Sala modular</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="floor" data-floor="2">
+            <p class="floor__num">2º Pavimento</p>
+            <h3>Produção audiovisual e eventos</h3>
+            <p>Estúdios de vídeo, fotografia, som, podcast e estúdios rápidos, salas de edição, sala multiuso, lounge e varanda. Paredes com placas duplas de gesso, lã de rocha e câmara de ar garantem o isolamento acústico.</p>
+            <div class="floor__gallery">
+              <figure class="wide" data-lightbox="p2" data-caption="Estúdio de vídeo"><img src="assets/img/int-video.webp" alt="Estúdio de vídeo com fundo verde e iluminação" loading="lazy" /><figcaption>Estúdio de vídeo</figcaption></figure>
+              <figure data-lightbox="p2" data-caption="Estúdio de fotografia"><img src="assets/img/int-foto.webp" alt="Estúdio de fotografia com fundo infinito e softboxes" loading="lazy" /><figcaption>Estúdio de fotografia</figcaption></figure>
+              <figure data-lightbox="p2" data-caption="Sala de podcast"><img src="assets/img/int-podcast.webp" alt="Sala de podcast com iluminação quente" loading="lazy" /><figcaption>Podcast</figcaption></figure>
+              <figure data-lightbox="p2" data-caption="Sala multiuso"><img src="assets/img/int-multiuso.webp" alt="Sala multiuso com cadeiras para eventos" loading="lazy" /><figcaption>Sala multiuso</figcaption></figure>
+              <figure data-lightbox="p2" data-caption="Lounge"><img src="assets/img/int-lounge.webp" alt="Lounge com sofás e vista para as árvores" loading="lazy" /><figcaption>Lounge</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="floor" data-floor="3">
+            <p class="floor__num">Cobertura</p>
+            <h3>Terraço e contemplação</h3>
+            <p>Cerca de <strong>600 m²</strong> de rooftop com pergolados, jardins e decks — espaço de convivência, yoga, descanso e contemplação da paisagem do Banhado ao pôr do sol.</p>
+            <div class="floor__gallery">
+              <figure class="wide" data-lightbox="p3" data-caption="Yoga ao pôr do sol"><img src="assets/img/roof-yoga.webp" alt="Pessoas praticando yoga no deck do rooftop" loading="lazy" /><figcaption>Bem-estar</figcaption></figure>
+              <figure data-lightbox="p3" data-caption="Pergolado"><img src="assets/img/roof-pergolado.webp" alt="Pergolado de madeira no rooftop" loading="lazy" /><figcaption>Pergolado</figcaption></figure>
+              <figure data-lightbox="p3" data-caption="Jardins do rooftop"><img src="assets/img/roof-jardim.webp" alt="Jardins com palmeiras no rooftop" loading="lazy" /><figcaption>Jardins</figcaption></figure>
+              <figure class="wide" data-lightbox="p3" data-caption="Vista para o Banhado"><img src="assets/img/roof-deck.webp" alt="Deck com mesas e vista para a mata do Banhado" loading="lazy" /><figcaption>Vista para o Banhado</figcaption></figure>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOGO ============ -->
+    <section class="play" id="jogo">
+      <div class="play__media"><img src="assets/img/jogo-mirante.webp" alt="Cena do passeio 3D: Júlia no rooftop do GALHA, de frente para o Banhado ao entardecer" loading="lazy" /></div>
+      <div class="container play__inner">
+        <div class="play__card" data-reveal>
+          <p class="label">Passeio 3D · mundo aberto</p>
+          <h2 class="play__title">Caminhe pelo GALHA com a Júlia</h2>
+          <p>O modelo do projeto, direto do Revit, virou um passeio jogável. Atravesse o vão livre, suba ao coworking e aos estúdios, descubra os <b>20 pontos do projeto</b> e termine no mirante, com o pôr do sol sobre o Banhado.</p>
+          <ul class="play__feats">
+            <li>Funciona no computador e no celular</li>
+            <li>Elevador panorâmico entre os andares</li>
+            <li>Cada ponto explica uma decisão de projeto</li>
+          </ul>
+          <a href="jogo/" class="btn magnetic"><span>Começar o passeio</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DESENHOS ============ -->
+    <section class="drawings" id="desenhos" data-theme="dark">
+      <svg class="wave wave--top" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
+        <path data-wave='{"base":60,"amp":26,"freq":1.1,"speed":0.25,"phase":2,"invert":1}' fill="#fbf6f0"/>
+        <path data-wave='{"base":70,"amp":24,"freq":1.1,"speed":0.25,"phase":2.25,"stroke":1}' fill="none" stroke="#b4783d" stroke-width="3"/>
+      </svg>
+      <div class="container">
+        <div class="section-head section-head--light" data-reveal><h2 class="h-section">Plantas</h2></div>
+
+        <div class="tabs" role="tablist" aria-label="Plantas do projeto">
+          <button role="tab" aria-selected="true" data-tab="implantacao">Implantação</button>
+          <button role="tab" aria-selected="false" data-tab="terreo">Térreo</button>
+          <button role="tab" aria-selected="false" data-tab="p1">1º Pav.</button>
+          <button role="tab" aria-selected="false" data-tab="p2">2º Pav.</button>
+          <button role="tab" aria-selected="false" data-tab="p3">Cobertura</button>
+          <span class="tabs__ink" aria-hidden="true"></span>
+        </div>
+
+        <div class="plans">
+          <figure class="plan is-active" data-panel="implantacao" data-lightbox="plantas" data-caption="Implantação · Av. Madre Thereza e Pça Afonso Pena">
+            <img src="assets/img/implantacao-anot.webp" alt="Planta de implantação entre a Av. Madre Thereza e a Praça Afonso Pena" loading="lazy" />
+            <figcaption><span>Implantação</span></figcaption>
+          </figure>
+          <figure class="plan" data-panel="terreo" data-lightbox="plantas" data-caption="Planta do térreo">
+            <img src="assets/img/planta-terreo-anot.webp" alt="Planta humanizada do térreo com cafeteria, recepção, jardins e cinema ao ar livre" loading="lazy" />
+            <figcaption><span>Térreo</span>Cafeteria, recepção e lounge. O deck e os jardins conectam os acessos e abrigam um cinema ao ar livre.</figcaption>
+          </figure>
+          <figure class="plan" data-panel="p1" data-lightbox="plantas" data-caption="Planta do 1º pavimento">
+            <img src="assets/img/planta-1-anot.webp" alt="Planta do primeiro pavimento com coworking" loading="lazy" />
+            <figcaption><span>1º Pavimento</span>Coworking com mesas compartilhadas, cabines acústicas, salas modulares, reunião e administração.</figcaption>
+          </figure>
+          <figure class="plan" data-panel="p2" data-lightbox="plantas" data-caption="Planta do 2º pavimento">
+            <img src="assets/img/planta-2-anot.webp" alt="Planta do segundo pavimento com estúdios" loading="lazy" />
+            <figcaption><span>2º Pavimento</span>Estúdios de vídeo, foto, som e podcast, estúdios rápidos, edição e sala multiuso.</figcaption>
+          </figure>
+          <figure class="plan" data-panel="p3" data-lightbox="plantas" data-caption="Planta da cobertura">
+            <img src="assets/img/planta-3-anot.webp" alt="Planta do rooftop com decks, jardins e pergolado" loading="lazy" />
+            <figcaption><span>Cobertura</span>Decks em madeira, jardins em laje verde e o pergolado central.</figcaption>
+          </figure>
+        </div>
+
+        <div class="section-head section-head--light cortes-head" data-reveal><h2 class="h-section">Cortes</h2></div>
+        <div class="cuts">
+          <div class="cut" data-reveal>
+            <div class="cut__switch" role="group" aria-label="Corte A-A: alternar visualização">
+              <button class="is-on" data-view="ilu">Ilustrado</button><button data-view="tec">Técnico</button>
+            </div>
+            <div class="cut__stage">
+              <img class="cut__img is-on" data-view="ilu" src="assets/img/corte-a-ilu.webp" alt="Corte A-A ilustrado mostrando pessoas em cada pavimento" loading="lazy" />
+              <img class="cut__img" data-view="tec" src="assets/img/corte-a-tec.webp" alt="Corte A-A técnico" loading="lazy" />
+            </div>
+            <p class="cut__label">Corte A-A</p>
+          </div>
+          <div class="cut" data-reveal>
+            <div class="cut__switch" role="group" aria-label="Corte B-B: alternar visualização">
+              <button class="is-on" data-view="ilu">Ilustrado</button><button data-view="tec">Técnico</button>
+            </div>
+            <div class="cut__stage">
+              <img class="cut__img is-on" data-view="ilu" src="assets/img/corte-b-ilu.webp" alt="Corte B-B ilustrado" loading="lazy" />
+              <img class="cut__img" data-view="tec" src="assets/img/corte-b-tec.webp" alt="Corte B-B técnico com níveis do subsolo ao rooftop" loading="lazy" />
+            </div>
+            <p class="cut__label">Corte B-B</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FACHADAS ============ -->
+    <section class="facades">
+      <div class="container">
+        <div class="section-head" data-reveal><h2 class="h-section">Fachadas</h2></div>
+        <div class="facade">
+          <div class="facade__draw" data-wipe><img src="assets/img/fachada-leste-tec.webp" alt="Fachada leste: parede curva em pedra moledo e brises metálicos inclinados" loading="lazy" /></div>
+          <div class="facade__text" data-reveal>
+            <p class="label">Fachada leste</p>
+            <p>A parede curva em <strong>pedra moledo</strong> contrasta com os brises metálicos verticais em metalon marrom, inclinados a 30°. A abertura curva no térreo relaciona os volumes superiores ao espaço aberto.</p>
+          </div>
+        </div>
+        <div class="facade facade--rev">
+          <div class="facade__draw" data-wipe><img src="assets/img/fachada-oeste-tec.webp" alt="Fachada oeste com brises-soleil móveis, elevador panorâmico e escada externa" loading="lazy" /></div>
+          <div class="facade__text" data-reveal>
+            <p class="label">Fachada oeste</p>
+            <p>Brises-soleil verticais <strong>móveis</strong>, pivotantes, controlam a incidência solar e criam ritmo. O elevador panorâmico e a escada externa retrátil completam a composição.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DETALHES (scroll horizontal) ============ -->
+    <section class="details" id="detalhes">
+      <div>
+        <div class="details__head container">
+          <div class="section-head" data-reveal><h2 class="h-section">Detalhes construtivos</h2></div>
+          <div class="details__nav">
+            <button class="details__prev" aria-label="Detalhe anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button class="details__next" aria-label="Próximo detalhe"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+        </div>
+        <div class="details__track">
+          <article class="det" data-v3d="brise30" tabindex="0" role="button" aria-label="Abrir detalhe em 3D"><span class="det__3d"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.2v9.6l-8 4.4-8-4.4V7.2z M4 7.2l8 4.4 8-4.4 M12 11.6v9.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>3D</span><div class="det__img"><img src="assets/img/det-brise.webp" alt="Detalhe do brise inclinado a 30 graus" loading="lazy" /></div><h3>Brise inclinado 30°</h3><p>Metalon marrom na fachada leste: composição visual e controle da exposição dos ambientes.</p></article>
+          <article class="det" data-v3d="brisemovel" tabindex="0" role="button" aria-label="Abrir detalhe em 3D"><span class="det__3d"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.2v9.6l-8 4.4-8-4.4V7.2z M4 7.2l8 4.4 8-4.4 M12 11.6v9.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>3D</span><div class="det__img"><img src="assets/img/det-brise-movel.webp" alt="Detalhe do brise-soleil móvel com rotação axial" loading="lazy" /></div><h3>Brise-soleil móvel</h3><p>Painéis pivotantes com rotação axial ajustam a incidência solar sobre os vidros a oeste.</p></article>
+          <article class="det" data-v3d="escada" tabindex="0" role="button" aria-label="Abrir detalhe em 3D"><span class="det__3d"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.2v9.6l-8 4.4-8-4.4V7.2z M4 7.2l8 4.4 8-4.4 M12 11.6v9.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>3D</span><div class="det__img"><img src="assets/img/det-escada.webp" alt="Detalhe da escada retrátil fechada e aberta" loading="lazy" /></div><h3>Escada retrátil</h3><p>Escada externa de emergência do rooftop, representada nas posições fechada e aberta.</p></article>
+          <article class="det" data-v3d="nervurada" tabindex="0" role="button" aria-label="Abrir detalhe em 3D"><span class="det__3d"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.2v9.6l-8 4.4-8-4.4V7.2z M4 7.2l8 4.4 8-4.4 M12 11.6v9.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>3D</span><div class="det__img"><img src="assets/img/det-laje-nervurada.webp" alt="Detalhe da laje nervurada bidirecional protendida" loading="lazy" /></div><h3>Laje nervurada protendida</h3><p>Nervuras em duas direções vencem os grandes vãos e viabilizam o térreo aberto. Acabamento em porcelanato.</p></article>
+          <article class="det" data-v3d="acustica" tabindex="0" role="button" aria-label="Abrir detalhe em 3D"><span class="det__3d"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.2v9.6l-8 4.4-8-4.4V7.2z M4 7.2l8 4.4 8-4.4 M12 11.6v9.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>3D</span><div class="det__img"><img src="assets/img/det-parede-acustica.webp" alt="Detalhe da parede acústica em camadas" loading="lazy" /></div><h3>Parede acústica</h3><p>Placa dupla de gesso acartonado, lã de rocha e câmara de ar para gravação e edição.</p></article>
+          <article class="det" data-v3d="drenante" tabindex="0" role="button" aria-label="Abrir detalhe em 3D"><span class="det__3d"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.2v9.6l-8 4.4-8-4.4V7.2z M4 7.2l8 4.4 8-4.4 M12 11.6v9.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>3D</span><div class="det__img"><img src="assets/img/det-piso-drenante.webp" alt="Detalhe do piso drenante" loading="lazy" /></div><h3>Piso drenante</h3><p>Placa de concreto poroso sobre camadas filtrantes e drenantes, favorecendo o manejo das águas pluviais.</p></article>
+          <article class="det" data-v3d="verde" tabindex="0" role="button" aria-label="Abrir detalhe em 3D"><span class="det__3d"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.2v9.6l-8 4.4-8-4.4V7.2z M4 7.2l8 4.4 8-4.4 M12 11.6v9.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>3D</span><div class="det__img"><img src="assets/img/det-laje-verde.webp" alt="Detalhe da laje verde" loading="lazy" /></div><h3>Laje verde</h3><p>Substrato vegetal, manta geotêxtil, camada drenante e proteção contra raízes: jardins sobre a estrutura.</p></article>
+          <article class="det" data-v3d="deck" tabindex="0" role="button" aria-label="Abrir detalhe em 3D"><span class="det__3d"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.2v9.6l-8 4.4-8-4.4V7.2z M4 7.2l8 4.4 8-4.4 M12 11.6v9.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>3D</span><div class="det__img"><img src="assets/img/det-deck.webp" alt="Detalhe do deck drenante elevado" loading="lazy" /></div><h3>Deck drenante</h3><p>Réguas de madeira WPC sobre apoios reguláveis, com espaço para escoamento e manutenção.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERIA ============ -->
+    <section class="gallery" id="galeria">
+      <div class="container">
+        <div class="section-head" data-reveal><h2 class="h-section">Galeria</h2></div>
+        <div class="masonry">
+          <figure class="m-xl" data-lightbox="galeria" data-caption="Vista ao entardecer, a partir da avenida"><img src="assets/img/hero.webp" alt="Vista do GALHA ao entardecer" loading="lazy" /></figure>
+          <figure class="m-tall" data-lightbox="galeria" data-v3d="building" data-caption="Vista aérea do rooftop"><span class="badge3d"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.2v9.6l-8 4.4-8-4.4V7.2z M4 7.2l8 4.4 8-4.4 M12 11.6v9.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Abrir em 3D</span><img src="assets/img/ext-aerea.webp" alt="Vista aérea do rooftop com decks e jardins" loading="lazy" /></figure>
+          <figure data-lightbox="galeria" data-caption="Fachada leste"><img src="assets/img/ext-fachada-leste.webp" alt="Fachada leste" loading="lazy" /></figure>
+          <figure class="m-wide" data-lightbox="galeria" data-caption="Fachada oeste com brises móveis"><img src="assets/img/ext-fachada-oeste.webp" alt="Fachada oeste com brises móveis" loading="lazy" /></figure>
+          <figure data-lightbox="galeria" data-caption="Perspectiva da esquina"><img src="assets/img/ext-perspectiva.webp" alt="Perspectiva da esquina com o volume curvo" loading="lazy" /></figure>
+          <figure class="m-iso" data-lightbox="galeria" data-v3d="building" data-caption="Perspectiva isométrica"><span class="badge3d"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.2v9.6l-8 4.4-8-4.4V7.2z M4 7.2l8 4.4 8-4.4 M12 11.6v9.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Abrir em 3D</span><img src="assets/img/ext-isometrica.webp" alt="Maquete isométrica do edifício" loading="lazy" /></figure>
+          <figure data-lightbox="galeria" data-caption="Cafeteria sob o vão livre"><img src="assets/img/int-cafeteria.webp" alt="Cafeteria" loading="lazy" /></figure>
+          <figure class="m-wide" data-lightbox="galeria" data-caption="Sala multiuso para eventos"><img src="assets/img/int-auditorio-1.webp" alt="Sala com cadeiras para eventos" loading="lazy" /></figure>
+          <figure data-lightbox="galeria" data-caption="Rooftop ao pôr do sol"><img src="assets/img/roof-jardim.webp" alt="Rooftop ao pôr do sol" loading="lazy" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FILME DE APRESENTAÇÃO ============ -->
+    <section class="film" id="apresentacao" data-theme="dark" aria-label="Filme de apresentação do GALHA">
+      <div class="film__intro container" data-reveal>
+        <p class="film__k">Filme de apresentação</p>
+        <h2 class="film__t">GALHA <em>em movimento</em></h2>
+        <p class="film__lead">Antes da história, um passeio pelo projeto — da cidade ao rooftop.</p>
+      </div>
+      <div class="film__stage">
+        <div class="film__frame" data-yt="nGr0ZpfTnMM">
+          <img class="film__video" src="https://i.ytimg.com/vi/nGr0ZpfTnMM/maxresdefault.jpg" onerror="this.onerror=null;this.src='assets/img/hero.webp'" alt="" loading="lazy" />
+          <div class="film__vignette" aria-hidden="true"></div>
+          <button class="film__play" type="button" aria-label="Assistir o filme">
+            <span class="film__ring"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></span>
+            <span class="film__label">Assistir o filme</span>
+          </button>
+        </div>
+      </div>
+      <a href="#historia" class="film__next">A seguir: <b>a história em quadrinhos</b> ↓</a>
+    </section>
+
+    <!-- ============ HISTÓRIA EM QUADRINHOS ============ -->
+    <section class="comic" id="historia">
+      <div class="container comic__head">
+        <div class="section-head" data-reveal><h2 class="h-section">A história</h2></div>
+        <p class="lead" data-reveal>Uma história em quadrinhos sobre <em>pessoas, espaços e conexões</em> — o caminho do GALHA, da cidade à primeira visita.</p>
+      </div>
+
+      <div class="book-stage" data-reveal>
+        <div class="book" aria-roledescription="livro" aria-label="História em quadrinhos GALHA" tabindex="0">
+          <!-- folhas geradas por JS a partir de .comic__pages -->
+        </div>
+        <p class="book__hint"><span>Clique ou arraste o canto da página para folhear</span></p>
+      </div>
+
+      <div class="container book__ui">
+        <div class="book__controls">
+          <button class="book__btn book__prev" aria-label="Página anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <p class="book__count" aria-live="polite"><b>Capa</b></p>
+          <button class="book__btn book__next" aria-label="Próxima página"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button class="book__zoom" aria-label="Ampliar página para leitura"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Ler ampliado</span></button>
+        </div>
+        <ol class="chapters">
+          <li><button data-page="1"><b>01</b>Uma cidade, muitas histórias</button></li>
+          <li><button data-page="2"><b>02</b>O paradoxo das conexões</button></li>
+          <li><button data-page="3"><b>03</b>Entre a praça e o horizonte</button></li>
+          <li><button data-page="4"><b>04</b>Aprender com outras arquiteturas</button></li>
+          <li><button data-page="5"><b>05</b>Construir sem interromper</button></li>
+          <li><button data-page="6"><b>06</b>Um nome que carrega raízes</button></li>
+          <li><button data-page="7"><b>07</b>A arquitetura ganha vida</button></li>
+          <li><button data-page="8"><b>08</b>O primeiro encontro</button></li>
+          <li><button data-page="9"><b>09</b>O espaço em uso</button></li>
+        </ol>
+      </div>
+
+      <!-- fonte das páginas (também usada pelo lightbox) -->
+      <div class="comic__pages" hidden>
+        <figure data-lightbox="hq" data-caption="Capa"><img loading="lazy" src="assets/hq/pagina-00.webp" alt="Capa: GALHA — uma história sobre pessoas, espaços e conexões, por Júlia Gagliardi Figueira" /></figure>
+        <figure data-lightbox="hq" data-caption="01 · Uma cidade, muitas histórias"><img loading="lazy" src="assets/hq/pagina-01.webp" alt="Capítulo 1: Uma cidade, muitas histórias" /></figure>
+        <figure data-lightbox="hq" data-caption="02 · O paradoxo das conexões"><img loading="lazy" src="assets/hq/pagina-02.webp" alt="Capítulo 2: O paradoxo das conexões" /></figure>
+        <figure data-lightbox="hq" data-caption="03 · Entre a praça e o horizonte"><img loading="lazy" src="assets/hq/pagina-03.webp" alt="Capítulo 3: Entre a praça e o horizonte" /></figure>
+        <figure data-lightbox="hq" data-caption="04 · Aprender com outras arquiteturas"><img loading="lazy" src="assets/hq/pagina-04.webp" alt="Capítulo 4: Aprender com outras arquiteturas" /></figure>
+        <figure data-lightbox="hq" data-caption="05 · Construir sem interromper"><img loading="lazy" src="assets/hq/pagina-05.webp" alt="Capítulo 5: Construir sem interromper" /></figure>
+        <figure data-lightbox="hq" data-caption="06 · Um nome que carrega raízes"><img loading="lazy" src="assets/hq/pagina-06.webp" alt="Capítulo 6: Um nome que carrega raízes" /></figure>
+        <figure data-lightbox="hq" data-caption="07 · A arquitetura ganha vida"><img loading="lazy" src="assets/hq/pagina-07.webp" alt="Capítulo 7: A arquitetura ganha vida" /></figure>
+        <figure data-lightbox="hq" data-caption="08 · O primeiro encontro"><img loading="lazy" src="assets/hq/pagina-08.webp" alt="Capítulo 8: O primeiro encontro" /></figure>
+        <figure data-lightbox="hq" data-caption="09 · O espaço em uso"><img loading="lazy" src="assets/hq/pagina-09.webp" alt="Capítulo 9: O espaço em uso" /></figure>
+        <figure data-lightbox="hq" data-caption="Fim"><img loading="lazy" src="assets/hq/pagina-10.webp" alt="Fim: uma história sobre pessoas, ideias, encontros e o poder de um espaço que conecta" /></figure>
+      </div>
+    </section>
+
+    <!-- ============ CRÉDITOS ============ -->
+    <footer class="credits" id="creditos" data-theme="dark">
+      <svg class="wave wave--top" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
+        <path data-wave='{"base":70,"amp":30,"freq":1.2,"speed":0.3,"phase":0,"invert":1}' fill="#fbf6f0"/>
+        <path data-wave='{"base":80,"amp":30,"freq":1.15,"speed":0.3,"phase":0.5,"stroke":1}' fill="none" stroke="#c98c4c" stroke-width="10" opacity=".9"/>
+        <path data-wave='{"base":92,"amp":28,"freq":1.1,"speed":0.28,"phase":0.9,"stroke":1}' fill="none" stroke="#f3dfc6" stroke-width="3" opacity=".7"/>
+      </svg>
+      <div class="container credits__grid">
+        <div class="credits__brand">
+          <img src="assets/img/logo-galha-light.png" alt="GALHA" class="credits__logo" />
+          <blockquote>“Nosso destino vive dentro de nós. Você só precisa ser corajoso o suficiente para enxergá-lo.”<cite>Merida, <i>Valente</i> (2012)</cite></blockquote>
+        </div>
+        <div class="credits__people">
+          <div data-reveal><p class="label label--light">Autora</p><p class="credits__name">Júlia Gagliardi Figueira</p></div>
+          <div data-reveal><p class="label label--light">Orientadora</p><p class="credits__name credits__name--sm">Me. Rita de Cassya Almeida Sousa</p></div>
+          <div data-reveal><p class="label label--light">Curso</p><p>Arquitetura e Urbanismo · FEAU<br />Trabalho Final de Graduação · 2026</p></div>
+          <div class="credits__actions" data-reveal>
+          <a class="btn btn--ig magnetic" href="https://www.instagram.com/arq.jugagliardi/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg><span>@arq.jugagliardi</span></a>
+          <a class="btn btn--ghost magnetic" href="assets/docs/monografia-galha-julia-gagliardi.pdf" target="_blank" rel="noopener">
+            <span>Ler a monografia</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          </div>
+        </div>
+      </div>
+      <div class="container credits__bottom">
+        <span class="univap"><img src="assets/img/logo-univap.webp" alt="Univap — Universidade do Vale do Paraíba" /></span>
+        <p>GALHA: Espaço de Coworking, Produção Audiovisual e Cultura · São José dos Campos, SP</p>
+        <a href="#top" class="totop">Voltar ao topo ↑</a>
+      </div>
+      <p class="credits__giant" aria-hidden="true">GALHA</p>
+    </footer>
+  </main>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" data-lenis-prevent role="dialog" aria-modal="true" aria-label="Visualização de imagem" hidden>
+    <button class="lightbox__close" aria-label="Fechar">×</button>
+    <button class="lightbox__nav lightbox__prev" aria-label="Anterior">‹</button>
+    <figure><img alt="" /><figcaption></figcaption></figure>
+    <button class="lightbox__nav lightbox__next" aria-label="Próxima">›</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+  <script type="module" src="js/model3d.js"></script>
+  <script type="module" src="js/viewer3d.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <title>GALHA — um passeio com a Júlia</title>
+  <meta name="description" content="Explore o projeto GALHA em 3D: caminhe pelo térreo, coworking, estúdios e rooftop, descubra os pontos do projeto e termine com a vista do Banhado." />
+  <meta name="theme-color" content="#06141a" />
+  <link rel="icon" type="image/png" href="../assets/img/logo-galha.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lustria&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" />
+  <link rel="preload" href="galha.glb" as="fetch" type="model/gltf-binary" crossorigin />
+  <link rel="preload" href="julia.glb" as="fetch" type="model/gltf-binary" crossorigin />
+  <link rel="preload" href="mobilia.json" as="fetch" type="application/json" crossorigin />
+  <link rel="stylesheet" href="jogo.css" />
+</head>
+<body>
+  <canvas id="game" tabindex="0" aria-label="Mundo 3D do projeto GALHA"></canvas>
+
+  <!-- barras de cinema + véu de transição -->
+  <div class="bars" id="bars" aria-hidden="true"><i></i><i></i></div>
+  <div class="fade" id="fade" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- abertura -->
+  <section class="intro" id="intro">
+    <div class="intro__shade"></div>
+    <div class="intro__card">
+      <img src="../assets/img/logo-galha-light.png" alt="GALHA" class="intro__logo" />
+      <p class="intro__k">Um passeio com a Júlia</p>
+      <h1>Explore<br />o GALHA</h1>
+      <p class="intro__lead">Caminhe pela praça, suba a escada até o coworking e os estúdios, pegue o elevador panorâmico até o rooftop e encontre os <b>20 pontos de descoberta</b> até o pôr do sol sobre o <b>Banhado</b>.</p>
+      <div class="intro__controls">
+        <div class="ctl ctl--desk"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span>andar</div>
+        <div class="ctl ctl--desk"><span><kbd>Shift</kbd></span>correr</div>
+        <div class="ctl ctl--desk"><span><kbd>E</kbd></span>elevador</div>
+        <div class="ctl ctl--desk"><span class="push-ico">⇢</span>empurre cadeiras · portas abrem sozinhas</div>
+        <div class="ctl ctl--desk"><span class="mouse"></span>clique e mova o mouse para olhar</div>
+        <div class="ctl ctl--desk"><span><kbd>M</kbd></span>zoom do radar</div>
+        <div class="ctl ctl--touch"><span class="joy-ico"></span>joystick à esquerda</div>
+        <div class="ctl ctl--touch"><span class="drag-ico"></span>arraste à direita para olhar</div>
+      </div>
+      <div class="intro__load"><span class="bar"><i></i></span><em>Carregando maquete… <b>0%</b></em></div>
+      <div class="intro__actions">
+        <button class="btn" id="start" disabled>Começar o passeio</button>
+        <button class="btn btn--ghost" id="resume" hidden>Continuar</button>
+      </div>
+      <div class="intro__opts">
+        <button id="qualityIntro" class="chip">Gráficos: <b>auto</b></button>
+        <a class="intro__back" href="../">← voltar ao site</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- título cinematográfico -->
+  <div class="title" id="title" aria-hidden="true">
+    <p class="title__k">Trabalho Final de Graduação · Júlia Gagliardi Figueira</p>
+    <h2 class="title__t">GALHA</h2>
+    <p class="title__s">Coworking · Produção Audiovisual · Cultura</p>
+    <button class="title__skip" id="skip">Pular ⏭</button>
+  </div>
+
+  <!-- HUD -->
+  <header class="hud" hidden>
+    <a class="hud__brand" href="../" aria-label="Voltar ao site"><img src="../assets/img/logo-galha-light.png" alt="GALHA" /></a>
+    <div class="hud__progress">
+      <p><b id="found">0</b> / <span id="total">20</span> pontos</p>
+      <span class="bar"><i id="bar"></i></span>
+    </div>
+    <div class="hud__tools">
+      <button id="btnList" aria-label="Lista de pontos" title="Lista de pontos (Tab)">☰</button>
+      <button id="btnSound" aria-label="Som" title="Som">♪</button>
+      <button id="btnQuality" aria-label="Qualidade gráfica" title="Qualidade gráfica">HD</button>
+      <button id="btnFull" aria-label="Tela cheia" title="Tela cheia">⤢</button>
+      <a href="../" class="hud__exit">Sair</a>
+    </div>
+  </header>
+
+  <!-- objetivo (canto superior direito, estilo missão) -->
+  <div class="obj" id="next" hidden>
+    <span class="obj__arrow" id="arrow">➜</span>
+    <span class="obj__txt"><small id="nextKicker">Próximo ponto</small><b id="nextName">—</b><em id="nextDist"></em></span>
+  </div>
+
+  <!-- radar -->
+  <div class="radar" id="radarWrap" hidden>
+    <canvas id="radar" width="220" height="220" aria-label="Radar"></canvas>
+    <span class="radar__floor" id="floorLabel">Térreo</span>
+  </div>
+
+  <!-- dica de interação -->
+  <button class="prompt" id="prompt" hidden><kbd>E</kbd><span>Usar o elevador</span></button>
+  <p class="hint" id="hint" hidden>Clique na tela para controlar a câmera com o mouse</p>
+
+  <!-- elevador -->
+  <nav class="lift" id="lift" hidden aria-label="Elevador panorâmico">
+    <p>Elevador</p>
+    <button data-floor="3" title="Rooftop">R</button>
+    <button data-floor="2" title="2º pavimento">2</button>
+    <button data-floor="1" title="1º pavimento">1</button>
+    <button data-floor="0" title="Térreo">T</button>
+  </nav>
+
+  <!-- banner de descoberta -->
+  <div class="banner" id="banner" aria-hidden="true">
+    <p class="banner__k">Ponto descoberto</p>
+    <p class="banner__t" id="bannerT"></p>
+  </div>
+
+  <!-- cartão de ponto -->
+  <aside class="card" id="card" aria-live="polite">
+    <div class="card__img"><img alt="" /></div>
+    <div class="card__body">
+      <p class="card__k"></p>
+      <h2 class="card__t"></h2>
+      <p class="card__p"></p>
+      <button class="btn btn--sm" id="cardOk">Continuar <kbd>Enter</kbd></button>
+    </div>
+  </aside>
+
+  <!-- lista -->
+  <aside class="list" id="list" hidden>
+    <div class="list__head"><h3>Pontos do passeio</h3><button id="listClose" aria-label="Fechar">×</button></div>
+    <ol id="listItems"></ol>
+    <button class="list__reset" id="reset">Recomeçar do zero</button>
+  </aside>
+
+  <!-- toast -->
+  <p class="toast" id="toast"></p>
+
+  <!-- toque -->
+  <div class="joy" id="joy"><i></i></div>
+  <button class="use" id="use" aria-label="Usar elevador" hidden>E</button>
+
+  <!-- final -->
+  <section class="final" id="final" hidden>
+    <div class="final__card">
+      <p class="final__k">Mirante do Banhado</p>
+      <h2>A paisagem também é projeto</h2>
+      <p>Daqui, o GALHA olha para o Banhado. A valorização dessas visuais orientou a implantação, a volumetria e a posição do rooftop: arquitetura, cidade e paisagem conectadas.</p>
+      <p class="final__stats" id="finalStats"></p>
+      <div class="final__actions">
+        <button class="btn" id="keep">Continuar explorando</button>
+        <a class="btn btn--ghost" href="../">Voltar ao site</a>
+      </div>
+    </div>
+  </section>
+
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/","three-mesh-bvh":"https://cdn.jsdelivr.net/npm/three-mesh-bvh@0.8.3/build/index.module.js"}}</script>
+  <script type="module" src="jogo.js"></script>
+</body>
+</html>
