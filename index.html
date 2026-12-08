@@ -41,8 +41,8 @@
     </a>
     <nav class="nav__links" aria-label="Seções">
       <a href="#projeto">Projeto</a>
-      <a href="#conceito">Conceito</a>
       <a href="#lugar">Lugar</a>
+      <a href="#conceito">Conceito</a>
       <a href="#pavimentos">Pavimentos</a>
       <a href="#desenhos">Desenhos</a>
       <a href="#galeria">Galeria</a>
@@ -58,8 +58,8 @@
   <div class="menu" data-lenis-prevent aria-hidden="true">
     <nav>
       <a href="#projeto">Projeto</a>
-      <a href="#conceito">Conceito</a>
       <a href="#lugar">Lugar</a>
+      <a href="#conceito">Conceito</a>
       <a href="#pavimentos">Pavimentos</a>
       <a href="#desenhos">Desenhos</a>
       <a href="#galeria">Galeria</a>
@@ -144,21 +144,6 @@
         <span>Coworking</span><i></i><span>Produção Audiovisual</span><i></i><span>Cultura</span><i></i><span>Economia Criativa</span><i></i><span>Permeabilidade Urbana</span><i></i>
       </div>
     </div>
-
-    <!-- ============ CONCEITO (GALHA) ============ -->
-    <section class="concept" id="conceito">
-      <div class="container concept__grid concept__grid--solo">
-        <div class="concept__text">
-          <div class="section-head" data-reveal><h2 class="h-section">Conceito</h2></div>
-          <ul class="concept__list" data-reveal>
-            <li>Conexão entre pessoas, atividades e espaços;</li>
-            <li>Colaboração e troca de conhecimentos;</li>
-            <li>Integração entre trabalho, criatividade e cultura;</li>
-            <li>Relação entre arquitetura, cidade e paisagem.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
 
     <!-- ============ PARA QUEM / COMO ============ -->
     <section class="people">
@@ -246,6 +231,21 @@
               <li>Flexibilidade espacial e setorização funcional</li>
             </ul>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONCEITO (GALHA) ============ -->
+    <section class="concept" id="conceito">
+      <div class="container concept__grid concept__grid--solo">
+        <div class="concept__text">
+          <div class="section-head" data-reveal><h2 class="h-section">Conceito</h2></div>
+          <ul class="concept__list" data-reveal>
+            <li>Conexão entre pessoas, atividades e espaços;</li>
+            <li>Colaboração e troca de conhecimentos;</li>
+            <li>Integração entre trabalho, criatividade e cultura;</li>
+            <li>Relação entre arquitetura, cidade e paisagem.</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -456,26 +456,56 @@
         </div>
 
         <div class="plans">
-          <figure class="plan is-active" data-panel="implantacao" data-lightbox="plantas" data-caption="Implantação · Av. Madre Thereza e Pça Afonso Pena">
-            <img src="assets/img/implantacao-anot.webp" alt="Planta de implantação entre a Av. Madre Thereza e a Praça Afonso Pena" loading="lazy" />
-            <figcaption><span>Implantação</span></figcaption>
-          </figure>
-          <figure class="plan" data-panel="terreo" data-lightbox="plantas" data-caption="Planta do térreo">
-            <img src="assets/img/planta-terreo-anot.webp" alt="Planta humanizada do térreo com cafeteria, recepção, jardins e cinema ao ar livre" loading="lazy" />
-            <figcaption><span>Térreo</span>Cafeteria, recepção e lounge. O deck e os jardins conectam os acessos e abrigam um cinema ao ar livre.</figcaption>
-          </figure>
-          <figure class="plan" data-panel="p1" data-lightbox="plantas" data-caption="Planta do 1º pavimento">
-            <img src="assets/img/planta-1-anot.webp" alt="Planta do primeiro pavimento com coworking" loading="lazy" />
-            <figcaption><span>1º Pavimento</span>Coworking com mesas compartilhadas, cabines acústicas, salas modulares, reunião e administração.</figcaption>
-          </figure>
-          <figure class="plan" data-panel="p2" data-lightbox="plantas" data-caption="Planta do 2º pavimento">
-            <img src="assets/img/planta-2-anot.webp" alt="Planta do segundo pavimento com estúdios" loading="lazy" />
-            <figcaption><span>2º Pavimento</span>Estúdios de vídeo, foto, som e podcast, estúdios rápidos, edição e sala multiuso.</figcaption>
-          </figure>
-          <figure class="plan" data-panel="p3" data-lightbox="plantas" data-caption="Planta da cobertura">
-            <img src="assets/img/planta-3-anot.webp" alt="Planta do rooftop com decks, jardins e pergolado" loading="lazy" />
-            <figcaption><span>Cobertura</span>Decks em madeira, jardins em laje verde e o pergolado central.</figcaption>
-          </figure>
+          <div class="plan is-active" data-panel="implantacao">
+            <figure class="plan__fig" data-lightbox="plantas" data-caption="Implantação · Av. Madre Thereza e Pça Afonso Pena"><img src="assets/img/implantacao-anot.webp" alt="Planta de implantação entre a Av. Madre Thereza e a Praça Afonso Pena com os nomes das ruas" loading="lazy" /></figure>
+            <div class="plan__side">
+              <p class="plan__cap"><span>Implantação</span></p>
+              <div class="plan__pics">
+                <figure data-lightbox="pp-implantacao" data-caption="Vista aérea do lote"><img src="assets/img/ext-aerea.webp" alt="Vista aérea do lote" loading="lazy" /><figcaption>Vista aérea do lote</figcaption></figure>
+                <figure data-lightbox="pp-implantacao" data-caption="Isométrica do conjunto"><img src="assets/img/ext-isometrica.webp" alt="Isométrica do conjunto" loading="lazy" /><figcaption>Isométrica do conjunto</figcaption></figure>
+              </div>
+            </div>
+          </div>
+          <div class="plan" data-panel="terreo">
+            <figure class="plan__fig" data-lightbox="plantas" data-caption="Planta do térreo"><img src="assets/img/planta-terreo-anot.webp" alt="Planta humanizada do térreo com cafeteria, recepção, jardins e cinema ao ar livre, com os cortes A-A e B-B" loading="lazy" /></figure>
+            <div class="plan__side">
+              <p class="plan__cap"><span>Térreo</span>Cafeteria, recepção e lounge. O deck e os jardins conectam os acessos e abrigam um cinema ao ar livre.</p>
+              <div class="plan__pics">
+                <figure data-lightbox="pp-terreo" data-caption="Recepção"><img src="assets/img/int-recepcao.webp" alt="Recepção" loading="lazy" /><figcaption>Recepção</figcaption></figure>
+                <figure data-lightbox="pp-terreo" data-caption="Cafeteria"><img src="assets/img/int-cafeteria.webp" alt="Cafeteria" loading="lazy" /><figcaption>Cafeteria</figcaption></figure>
+              </div>
+            </div>
+          </div>
+          <div class="plan" data-panel="p1">
+            <figure class="plan__fig" data-lightbox="plantas" data-caption="Planta do 1º pavimento"><img src="assets/img/planta-1-anot.webp" alt="Planta do primeiro pavimento com coworking, com os cortes A-A e B-B" loading="lazy" /></figure>
+            <div class="plan__side">
+              <p class="plan__cap"><span>1º Pavimento</span>Coworking com mesas compartilhadas, cabines acústicas, salas modulares, reunião e administração.</p>
+              <div class="plan__pics">
+                <figure data-lightbox="pp-p1" data-caption="Coworking"><img src="assets/img/int-coworking.webp" alt="Coworking" loading="lazy" /><figcaption>Coworking</figcaption></figure>
+                <figure data-lightbox="pp-p1" data-caption="Sala de reunião"><img src="assets/img/int-reuniao.webp" alt="Sala de reunião" loading="lazy" /><figcaption>Sala de reunião</figcaption></figure>
+              </div>
+            </div>
+          </div>
+          <div class="plan" data-panel="p2">
+            <figure class="plan__fig" data-lightbox="plantas" data-caption="Planta do 2º pavimento"><img src="assets/img/planta-2-anot.webp" alt="Planta do segundo pavimento com estúdios, com os cortes A-A e B-B" loading="lazy" /></figure>
+            <div class="plan__side">
+              <p class="plan__cap"><span>2º Pavimento</span>Estúdios de vídeo, foto, som e podcast, estúdios rápidos, edição e sala multiuso.</p>
+              <div class="plan__pics">
+                <figure data-lightbox="pp-p2" data-caption="Estúdio de vídeo"><img src="assets/img/int-video.webp" alt="Estúdio de vídeo" loading="lazy" /><figcaption>Estúdio de vídeo</figcaption></figure>
+                <figure data-lightbox="pp-p2" data-caption="Podcast"><img src="assets/img/int-podcast.webp" alt="Podcast" loading="lazy" /><figcaption>Podcast</figcaption></figure>
+              </div>
+            </div>
+          </div>
+          <div class="plan" data-panel="p3">
+            <figure class="plan__fig" data-lightbox="plantas" data-caption="Planta da cobertura"><img src="assets/img/planta-3-anot.webp" alt="Planta do rooftop com decks, jardins e pergolado, com os cortes A-A e B-B" loading="lazy" /></figure>
+            <div class="plan__side">
+              <p class="plan__cap"><span>Cobertura</span>Decks em madeira, jardins em laje verde e o pergolado central.</p>
+              <div class="plan__pics">
+                <figure data-lightbox="pp-p3" data-caption="Pergolado"><img src="assets/img/roof-pergolado.webp" alt="Pergolado" loading="lazy" /><figcaption>Pergolado</figcaption></figure>
+                <figure data-lightbox="pp-p3" data-caption="Vista para o Banhado"><img src="assets/img/roof-deck.webp" alt="Vista para o Banhado" loading="lazy" /><figcaption>Vista para o Banhado</figcaption></figure>
+              </div>
+            </div>
+          </div>
         </div>
 
         <div class="section-head section-head--light cortes-head" data-reveal><h2 class="h-section">Cortes</h2></div>

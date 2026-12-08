@@ -376,10 +376,10 @@ html:not(.js) .manifesto .w { opacity: 1; }
 .plans { position: relative; display: grid; }
 .plan { grid-area: 1 / 1; display: grid; grid-template-columns: 1.6fr 1fr; gap: 2rem; align-items: center; opacity: 0; visibility: hidden; transition: opacity .6s var(--ease), visibility .6s; }
 .plan.is-active { opacity: 1; visibility: visible; }
-.plan img { width: 100%; height: clamp(320px, 62vh, 640px); object-fit: contain; background: var(--cream); border-radius: var(--radius); padding: clamp(1rem, 2vw, 2rem); cursor: zoom-in; transform: scale(.97); transition: transform .9s var(--ease); }
+.plan__fig img { width: 100%; height: clamp(320px, 62vh, 640px); object-fit: contain; background: var(--cream); border-radius: var(--radius); padding: clamp(1rem, 2vw, 2rem); cursor: zoom-in; transform: scale(.97); transition: transform .9s var(--ease); }
 .plan.is-active img { transform: none; }
-.plan figcaption { font-family: var(--f-serif); font-size: clamp(1.1rem, 1.6vw, 1.4rem); line-height: 1.5; color: var(--sand); }
-.plan figcaption span { display: block; font-family: var(--f-serif); font-size: clamp(2rem, 3.4vw, 3rem); color: var(--cream); margin-bottom: .6rem; }
+.plan__cap { font-family: var(--f-serif); font-size: clamp(1.1rem, 1.6vw, 1.4rem); line-height: 1.5; color: var(--sand); }
+.plan__cap span { display: block; font-family: var(--f-serif); font-size: clamp(2rem, 3.4vw, 3rem); color: var(--cream); margin-bottom: .6rem; }
 
 .cortes-head { margin-top: clamp(4rem, 8vw, 7rem); }
 .cuts { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 3vw, 2.5rem); }
@@ -614,7 +614,7 @@ html.no-anim .tree__tag { opacity: 1 !important; }
   .masonry { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 150px; }
   .masonry figure, .masonry .m-tall { grid-column: span 1; grid-row: span 2; }
   .masonry .m-xl, .masonry .m-wide, .masonry .m-iso { grid-column: span 2; grid-row: span 2; }
-  .plan img { height: auto; max-height: 70vh; }
+  .plan__fig img { height: auto; max-height: 70vh; }
   .det { width: 78vw; }
   .details__nav { display: none; }
   .credits__bottom { flex-direction: column; text-align: center; }
@@ -696,8 +696,8 @@ html.no-anim .tree__tag { opacity: 1 !important; }
   .tabs::-webkit-scrollbar { display: none; }
   .tabs button { padding: .6rem .85rem; font-size: .58rem; white-space: nowrap; }
   .plan { gap: 1.2rem; }
-  .plan figcaption { font-size: 1rem; }
-  .plan figcaption span { font-size: 1.6rem; }
+  .plan__cap { font-size: 1rem; }
+  .plan__cap span { font-size: 1.6rem; }
   .cut { padding: .6rem; border-radius: 16px; }
   .cut__switch { top: 1rem; right: 1rem; }
   .cut__switch button { padding: .45rem .7rem; font-size: .52rem; }
@@ -1029,3 +1029,17 @@ html.v3d-open { overflow: hidden; }
 .film__yt { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; z-index: 5; background: #000; }
 .film.is-missing .film__play, .film.is-missing .film__ctrl { display: none; }
 .film.is-missing .film__video { filter: none; }
+
+/* ---------- plantas + duas imagens ao lado ---------- */
+.plan__fig { margin: 0; }
+.plan__fig img { width: 100%; height: clamp(320px, 62vh, 640px); object-fit: contain; background: var(--cream); border-radius: var(--radius); padding: clamp(1rem, 2vw, 2rem); cursor: zoom-in; transform: scale(.97); transition: transform .9s var(--ease); display: block; }
+.plan.is-active .plan__fig img { transform: none; }
+.plan__side { display: grid; gap: 1.4rem; align-content: center; }
+.plan__cap { margin: 0; font-family: var(--f-serif); font-size: clamp(1rem, 1.4vw, 1.2rem); line-height: 1.5; color: var(--sand); }
+.plan__cap span { display: block; font-size: clamp(2rem, 3.4vw, 3rem); color: var(--cream); margin-bottom: .5rem; }
+.plan__pics { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.plan__pics figure { margin: 0; cursor: zoom-in; }
+.plan__pics img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; display: block; transition: transform .6s var(--ease); }
+.plan__pics figure:hover img { transform: scale(1.03); }
+.plan__pics figcaption { margin-top: .45rem; font: 600 .66rem/1.3 var(--f-sans); letter-spacing: .18em; text-transform: uppercase; color: var(--sand); }
+@media (max-width: 900px) { .plan__fig img { height: auto; max-height: 70vh; } }
