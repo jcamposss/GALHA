@@ -1080,3 +1080,16 @@ html.v3d-open { overflow: hidden; }
   .setor__row { grid-template-columns: 2.9rem minmax(0, 1fr) 6.8rem; }
   .setor__uso b { font-size: .56rem; letter-spacing: .06em; overflow-wrap: anywhere; }
 }
+/* detalhamentos ao lado das plantas */
+.plan__side { gap: 1rem; }
+.plan__k { margin: .4rem 0 0; font: 700 .64rem/1 var(--f-sans); letter-spacing: .26em; text-transform: uppercase; color: var(--copper-2, #c98c4c); }
+.plan__dets { display: grid; grid-template-columns: repeat(2, 1fr); gap: .8rem; }
+.plan__dets--1 { grid-template-columns: 1fr 1fr; }
+.plan__dets--3 { grid-template-columns: repeat(3, 1fr); }
+.plan__dets figure { margin: 0; cursor: zoom-in; }
+.plan__dets img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: var(--cream); border-radius: 12px; padding: .35rem; display: block; }
+.plan__dets figcaption { margin-top: .4rem; font: 600 .6rem/1.3 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--sand); }
+.plan--solo { grid-template-columns: 1fr; max-width: 980px; margin: 0 auto; }
+.plan--solo .plan__side { display: none; }
+/* filme: esconde a faixa do topo do YouTube (título e canal) */
+.film__yt { top: -64px; height: calc(100% + 64px); }
