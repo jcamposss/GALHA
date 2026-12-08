@@ -336,104 +336,36 @@
         <p class="lead floors__lead" data-reveal>Os usos mais públicos ocupam os níveis inferiores; as atividades que exigem maior controle técnico e acústico sobem. No topo, a paisagem.</p>
       </div>
 
-      <div class="container floors__grid">
-        <div class="floors__sticky">
-          <div class="model is-fallback" data-model>
-            <div class="model__canvas" aria-label="Maquete 3D interativa do GALHA com quatro pavimentos" role="img"></div>
-            <div class="model__tags" aria-hidden="true"></div>
-            <div class="model__top">
-              <p class="model__badge"><span class="dot"></span>Maquete 3D</p>
-              <span class="model__actions"><button class="model__full" type="button" data-v3d="building" aria-label="Abrir maquete em tela cheia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.2v9.6l-8 4.4-8-4.4V7.2z M4 7.2l8 4.4 8-4.4 M12 11.6v9.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Tela cheia</span></button>
-              <button class="model__explode" aria-pressed="true"><span class="model__explode-on">Montar</span><span class="model__explode-off">Explodir</span></button></span>
+      <div class="container setor">
+        <div class="setor__col" data-reveal>
+          <p class="setor__k">Setorização</p>
+          <div class="setor__stack">
+            <div class="setor__row" data-floor="3">
+              <p class="setor__pav">3º Pav.</p>
+              <img class="setor__img" src="assets/img/piso-3.webp" alt="Pavimento 3º Pav.: terraço" loading="lazy" />
+              <p class="setor__uso"><b>Terraço</b><span>Rooftop com pergolado, jardins e decks</span></p>
             </div>
-            <div class="model__info" aria-live="polite"><b>Todos os pavimentos</b><span>Arraste para girar · toque num andar</span></div>
-            <button class="model__activate" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M21 3v6h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Toque para girar a maquete</button>
-            <div class="model__fallback">
-              <div class="axon" aria-hidden="true">
-                <img class="axon__floor" data-floor="3" src="assets/img/piso-3.webp" alt="" style="--top:0%;--h:24.05%" />
-                <img class="axon__floor" data-floor="2" src="assets/img/piso-2.webp" alt="" style="--top:24.05%;--h:24.75%" />
-                <img class="axon__floor" data-floor="1" src="assets/img/piso-1.webp" alt="" style="--top:48.79%;--h:25.53%" />
-                <img class="axon__floor" data-floor="0" src="assets/img/piso-0.webp" alt="" style="--top:74.32%;--h:25.68%" />
-              </div>
+            <div class="setor__row" data-floor="2">
+              <p class="setor__pav">2º Pav.</p>
+              <img class="setor__img" src="assets/img/piso-2.webp" alt="Pavimento 2º Pav.: produção audiovisual e eventos" loading="lazy" />
+              <p class="setor__uso"><b>Produção audiovisual e eventos</b><span>Estúdios, edição e sala multiuso</span></p>
+            </div>
+            <div class="setor__row" data-floor="1">
+              <p class="setor__pav">1º Pav.</p>
+              <img class="setor__img" src="assets/img/piso-1.webp" alt="Pavimento 1º Pav.: coworking e administração" loading="lazy" />
+              <p class="setor__uso"><b>Coworking e administração</b><span>Mesas compartilhadas, cabines e salas</span></p>
+            </div>
+            <div class="setor__row" data-floor="0">
+              <p class="setor__pav">Térreo</p>
+              <img class="setor__img" src="assets/img/piso-0.webp" alt="Pavimento Térreo: cafeteria, recepção e lounge" loading="lazy" />
+              <p class="setor__uso"><b>Cafeteria, recepção e lounge</b><span>Vão livre aberto para a praça</span></p>
             </div>
           </div>
-          <div class="floor-chips" role="group" aria-label="Escolher pavimento">
-            <button data-floor="all" class="is-active">Todos</button>
-            <button data-floor="0">Térreo</button>
-            <button data-floor="1">1º Pav.</button>
-            <button data-floor="2">2º Pav.</button>
-            <button data-floor="3">Cobertura</button>
-          </div>
         </div>
-
-        <div class="floors__panels">
-          <article class="floor" data-floor="0">
-            <p class="floor__num">Térreo</p>
-            <h3>Cafeteria, recepção e lounge</h3>
-            <p>O principal nível de acolhimento. Um vão livre de <strong>22,13 × 11,45 m</strong> permite que o olhar atravesse o terreno da Praça Afonso Pena até o Banhado, estendendo a praça para dentro do lote.</p>
-            <div class="floor__gallery">
-              <figure data-lightbox="terreo" data-caption="Recepção"><img src="assets/img/int-recepcao.webp" alt="Recepção com balcão de madeira e logotipo GALHA" loading="lazy" /><figcaption>Recepção</figcaption></figure>
-              <figure data-lightbox="terreo" data-caption="Cafeteria sob o vão livre"><img src="assets/img/int-cafeteria.webp" alt="Cafeteria aberta sob o vão livre" loading="lazy" /><figcaption>Cafeteria</figcaption></figure>
-              <figure class="wide" data-lightbox="terreo" data-caption="Convivência ao ar livre"><img src="assets/img/ext-cinema.webp" alt="Área externa com cinema ao ar livre e mobiliário iluminado" loading="lazy" /><figcaption>Convivência ao ar livre</figcaption></figure>
-            </div>
-          </article>
-
-          <article class="floor" data-floor="1">
-            <p class="floor__num">1º Pavimento</p>
-            <h3>Coworking e administração</h3>
-            <p>Mesas compartilhadas no centro, quatro cabines privativas com tratamento acústico, salas modulares, sala de reunião, impressão e plotagem — além de cozinha, descanso e varanda.</p>
-            <div class="floor__gallery">
-              <figure class="wide" data-lightbox="p1" data-caption="Mesas compartilhadas do coworking"><img src="assets/img/int-coworking.webp" alt="Coworking com mesas compartilhadas e jardineiras" loading="lazy" /><figcaption>Mesas compartilhadas</figcaption></figure>
-              <figure data-lightbox="p1" data-caption="Cozinha e descanso"><img src="assets/img/int-cozinha.webp" alt="Cozinha e área de descanso com mesas de madeira" loading="lazy" /><figcaption>Cozinha e descanso</figcaption></figure>
-              <figure data-lightbox="p1" data-caption="Sala de reunião"><img src="assets/img/int-reuniao.webp" alt="Sala de reunião com projeção" loading="lazy" /><figcaption>Sala de reunião</figcaption></figure>
-              <figure data-lightbox="p1" data-caption="Administração"><img src="assets/img/int-administracao.webp" alt="Ambiente administrativo com estações de trabalho" loading="lazy" /><figcaption>Administração</figcaption></figure>
-              <figure data-lightbox="p1" data-caption="Sala modular"><img src="assets/img/int-sala-modular.webp" alt="Sala modular com mesa longa de madeira" loading="lazy" /><figcaption>Sala modular</figcaption></figure>
-            </div>
-          </article>
-
-          <article class="floor" data-floor="2">
-            <p class="floor__num">2º Pavimento</p>
-            <h3>Produção audiovisual e eventos</h3>
-            <p>Estúdios de vídeo, fotografia, som, podcast e estúdios rápidos, salas de edição, sala multiuso, lounge e varanda. Paredes com placas duplas de gesso, lã de rocha e câmara de ar garantem o isolamento acústico.</p>
-            <div class="floor__gallery">
-              <figure class="wide" data-lightbox="p2" data-caption="Estúdio de vídeo"><img src="assets/img/int-video.webp" alt="Estúdio de vídeo com fundo verde e iluminação" loading="lazy" /><figcaption>Estúdio de vídeo</figcaption></figure>
-              <figure data-lightbox="p2" data-caption="Estúdio de fotografia"><img src="assets/img/int-foto.webp" alt="Estúdio de fotografia com fundo infinito e softboxes" loading="lazy" /><figcaption>Estúdio de fotografia</figcaption></figure>
-              <figure data-lightbox="p2" data-caption="Sala de podcast"><img src="assets/img/int-podcast.webp" alt="Sala de podcast com iluminação quente" loading="lazy" /><figcaption>Podcast</figcaption></figure>
-              <figure data-lightbox="p2" data-caption="Sala multiuso"><img src="assets/img/int-multiuso.webp" alt="Sala multiuso com cadeiras para eventos" loading="lazy" /><figcaption>Sala multiuso</figcaption></figure>
-              <figure data-lightbox="p2" data-caption="Lounge"><img src="assets/img/int-lounge.webp" alt="Lounge com sofás e vista para as árvores" loading="lazy" /><figcaption>Lounge</figcaption></figure>
-            </div>
-          </article>
-
-          <article class="floor" data-floor="3">
-            <p class="floor__num">Cobertura</p>
-            <h3>Terraço e contemplação</h3>
-            <p>Cerca de <strong>600 m²</strong> de rooftop com pergolados, jardins e decks — espaço de convivência, yoga, descanso e contemplação da paisagem do Banhado ao pôr do sol.</p>
-            <div class="floor__gallery">
-              <figure class="wide" data-lightbox="p3" data-caption="Yoga ao pôr do sol"><img src="assets/img/roof-yoga.webp" alt="Pessoas praticando yoga no deck do rooftop" loading="lazy" /><figcaption>Bem-estar</figcaption></figure>
-              <figure data-lightbox="p3" data-caption="Pergolado"><img src="assets/img/roof-pergolado.webp" alt="Pergolado de madeira no rooftop" loading="lazy" /><figcaption>Pergolado</figcaption></figure>
-              <figure data-lightbox="p3" data-caption="Jardins do rooftop"><img src="assets/img/roof-jardim.webp" alt="Jardins com palmeiras no rooftop" loading="lazy" /><figcaption>Jardins</figcaption></figure>
-              <figure class="wide" data-lightbox="p3" data-caption="Vista para o Banhado"><img src="assets/img/roof-deck.webp" alt="Deck com mesas e vista para a mata do Banhado" loading="lazy" /><figcaption>Vista para o Banhado</figcaption></figure>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ JOGO ============ -->
-    <section class="play" id="jogo">
-      <div class="play__media"><img src="assets/img/jogo-mirante.webp" alt="Cena do passeio 3D: Júlia no rooftop do GALHA, de frente para o Banhado ao entardecer" loading="lazy" /></div>
-      <div class="container play__inner">
-        <div class="play__card" data-reveal>
-          <p class="label">Passeio 3D · mundo aberto</p>
-          <h2 class="play__title">Caminhe pelo GALHA com a Júlia</h2>
-          <p>O modelo do projeto, direto do Revit, virou um passeio jogável. Atravesse o vão livre, suba ao coworking e aos estúdios, descubra os <b>20 pontos do projeto</b> e termine no mirante, com o pôr do sol sobre o Banhado.</p>
-          <ul class="play__feats">
-            <li>Funciona no computador e no celular</li>
-            <li>Elevador panorâmico entre os andares</li>
-            <li>Cada ponto explica uma decisão de projeto</li>
-          </ul>
-          <a href="jogo/" class="btn magnetic"><span>Começar o passeio</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
+        <figure class="setor__col setor__impl" data-reveal data-lightbox="setor-impl" data-caption="Implantação · Av. Madre Thereza e Pça Afonso Pena">
+          <p class="setor__k">Implantação</p>
+          <img src="assets/img/implantacao-anot.webp" alt="Planta de implantação entre a Av. Madre Thereza e a Praça Afonso Pena" loading="lazy" />
+        </figure>
       </div>
     </section>
 
@@ -663,6 +595,24 @@
         <figure data-lightbox="hq" data-caption="08 · O primeiro encontro"><img loading="lazy" src="assets/hq/pagina-08.webp" alt="Capítulo 8: O primeiro encontro" /></figure>
         <figure data-lightbox="hq" data-caption="09 · O espaço em uso"><img loading="lazy" src="assets/hq/pagina-09.webp" alt="Capítulo 9: O espaço em uso" /></figure>
         <figure data-lightbox="hq" data-caption="Fim"><img loading="lazy" src="assets/hq/pagina-10.webp" alt="Fim: uma história sobre pessoas, ideias, encontros e o poder de um espaço que conecta" /></figure>
+      </div>
+    </section>
+
+    <!-- ============ JOGO ============ -->
+    <section class="play" id="jogo">
+      <div class="play__media"><img src="assets/img/jogo-mirante.webp" alt="Cena do passeio 3D: Júlia no rooftop do GALHA, de frente para o Banhado ao entardecer" loading="lazy" /></div>
+      <div class="container play__inner">
+        <div class="play__card" data-reveal>
+          <p class="label">Passeio 3D · mundo aberto</p>
+          <h2 class="play__title">Caminhe pelo GALHA com a Júlia</h2>
+          <p>O modelo do projeto, direto do Revit, virou um passeio jogável. Atravesse o vão livre, suba ao coworking e aos estúdios, descubra os <b>20 pontos do projeto</b> e termine no mirante, com o pôr do sol sobre o Banhado.</p>
+          <ul class="play__feats">
+            <li>Funciona no computador e no celular</li>
+            <li>Elevador panorâmico entre os andares</li>
+            <li>Cada ponto explica uma decisão de projeto</li>
+          </ul>
+          <a href="jogo/" class="btn magnetic"><span>Começar o passeio</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
       </div>
     </section>
 
